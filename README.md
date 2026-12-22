@@ -8,6 +8,16 @@ Atlas is a map-first web app built around **one map**: places and events near yo
 
 > **Current state (2026-10-10):** Atlas works without an account (**Guest Mode**, data stored on this device) and includes an **interactive tutorial**. Signed in, it runs against the linked Supabase project. Ticketmaster live data is verified through the deployed Edge Function. The one remaining external blocker is public email delivery, which needs custom SMTP. See [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md).
 
+## Save a place on your map
+
+**1.** Open **My pins**, choose **Add custom pin**, then click a spot on the map.
+
+![My pins open beside a map of Manhattan](docs/screenshots/map.png)
+
+**2.** Give the pin a title and choose or create a group. Click **Create pin** to save it. In Guest Mode, pins stay on this device.
+
+![New custom pin titled Midtown meetup in the Weekend plans group](docs/screenshots/new-pin.png)
+
 ## Unified map overhaul (2026-10-11)
 
 - **One map:** the old Discover screen is now part of **My Map**. The side panel has two tabs: **Nearby** (categories, filters, "Things near me" sorted closest-first with "0.4 mi away") and **My pins** (maps, custom pins, expandable groups). Old Discover links (`/?place=…`) still work.
